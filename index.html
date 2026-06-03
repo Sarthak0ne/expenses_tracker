@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expenses Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ══════════════════════════════════════
+     PAGE 1 — LOGIN
+     URL: index.html  (default page)
+══════════════════════════════════════ -->
+<div id="login" class="section">
+  <div class="login-wrap">
+
+    <!-- Left Panel -->
+    <div class="login-left">
+      <div class="brand">
+        <div class="brand-icon">◇</div>
+        <span class="brand-name">Expenses Tracker</span>
+      </div>
+      <p class="login-tagline">Master your money with professional precision and clarity.</p>
+      <div class="chart-box">
+        <img src="photo.jpg" alt="illustration" style="width:100%; border-radius:10px;" />
+      </div>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="login-right">
+      <h1>Welcome back</h1>
+      <p>Enter your details to access your account.</p>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="ram@gmail.com" />
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" placeholder="••••••••" />
+      </div>
+
+      <div class="form-row">
+        <label class="check-label">
+          <input type="checkbox" checked /> Remember for 30 days
+        </label>
+        <a href="#" class="link">Forgot password?</a>
+      </div>
+
+      <a href="#dashboard" class="btn btn-blue">Sign In &nbsp;→</a>
+
+      <div class="divider">OR CONTINUE WITH</div>
+
+      <div class="social-row">
+        <a href="#dashboard" class="btn btn-outline">🔵 Google</a>
+        <a href="#dashboard" class="btn btn-outline">🍎 Apple</a>
+      </div>
+
+      <p class="signup-note">Don't have an account? <a href="#" class="link">Sign up for free</a></p>
+    </div>
+
+  </div>
+</div>
+
+
+        <!-- ══════════════════════════════════════
+     PAGE 2 — DASHBOARD
+     URL: index.html#dashboard
+══════════════════════════════════════ -->
+        <div id="dashboard" class="section">
+            <div class="app-layout">
+
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div class="brand">
+                        <div class="brand-icon">◇</div>
+                        <span class="brand-name">Expenses Tracker</span>
+                    </div>
+                    <ul class="nav">
+                        <li><a href="#dashboard" class="active"><span class="nav-icon">⊞</span> Dashboard</a></li>
+                        <li><a href="#calendar"><span class="nav-icon">📅</span> Calendar</a></li>
+                        <li><a href="#dashboard"><span class="nav-icon">⇄</span> Transactions</a></li>
+                        <li><a href="#dashboard"><span class="nav-icon">👤</span> Profile</a></li>
+                        <li><a href="#dashboard"><span class="nav-icon">⚙</span> Settings</a></li>
+                    </ul>
+                    <a href="#login" class="logout">↩ Logout</a>
+                </aside>
+
+                <!-- Main Content -->
+                <div class="main">
+
+                    <!-- Topbar -->
+                    <header class="topbar">
+                        <span class="topbar-title">Dashboard</span>
+                        <div class="search">
+                            <span class="search-icon">🔍</span>
+                            <input type="text" placeholder="Search transactions..." />
+                        </div>
+                        <div class="user-chip">
+                            <div>
+                                <strong>Ram</strong>
+                                <span>Premium Plan</span>
+                            </div>
+                            <div class="avatar">R</div>
+                        </div>
+                    </header>
+
+                    <!-- Body -->
+                    <div class="dash-body">
+
+                        <!-- Stat Cards -->
+                        <div class="stats">
+                            <div class="stat-card">
+                                <div class="stat-label">Total Balance</div>
+                                <div class="stat-value">RS 12,450.00</div>
+                                <div class="stat-up">↗ +2.5% vs last month</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-label">Total Income</div>
+                                <div class="stat-value income">RS 4,200.00</div>
+                                <div class="stat-up">↗ +12.3% vs last month</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-label">Total Expenses</div>
+                                <div class="stat-value expense">RS 1,750.00</div>
+                                <div class="stat-dn">↘ -4.1% vs last month</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-label">This Month (Net)</div>
+                                <div class="stat-value income">+RS 2,450.00</div>
+                            </div>
+                        </div>
+
+                        <!-- Transactions Table -->
+                        <div class="card">
+                            <div class="card-head">
+                                <div>
+                                    <h2>Recent Transactions</h2>
+                                    <p>View and manage your latest financial activity</p>
+                                </div>
+                            </div>
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Category</th>
+                                        <th>Amount</th>
+                                        <th>Date</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Salary</td>
+                                        <td class="income">+RS 4,200.00</td>
+                                        <td>Oct 01, 2024</td>
+                                        <td><span class="badge badge-done">Completed</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="dot" style="background:#4a7fa5"></span>Housing</td>
+                                        <td class="expense">-RS 1,200.00</td>
+                                        <td>Oct 02, 2024</td>
+                                        <td><span class="badge badge-done">Completed</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="dot" style="background:#e74c3c"></span>Dining</td>
+                                        <td class="expense">-RS 85.50</td>
+                                        <td>Oct 03, 2024</td>
+                                        <td><span class="badge badge-done">Completed</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="dot" style="background:#f59e0b"></span>Transport</td>
+                                        <td class="expense">-RS 45.00</td>
+                                        <td>Oct 04, 2024</td>
+                                        <td><span class="badge badge-pending">Pending</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="dot" style="background:#2ecc71"></span>Internet</td>
+                                        <td class="expense">-RS 60.00</td>
+                                        <td>Oct 05, 2024</td>
+                                        <td><span class="badge badge-done">Completed</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <a href="#calendar" class="view-all">View All Transactions →</a>
+                        </div>
+
+                        <!-- Right Column -->
+                        <div class="right-col">
+
+                            <!-- Spend Breakdown -->
+                            <div class="card">
+                                <div class="card-head">
+                                    <div>
+                                        <h2>Spend Breakdown</h2>
+                                        <p>Top categories this month</p>
+                                    </div>
+                                </div>
+                                <div class="donut-wrap">
+                                    <div class="donut"></div>
+                                </div>
+                            </div>
+
+                            <!-- Upcoming Bills -->
+                            <div class="card">
+                                <div class="card-head">
+                                    <div>
+                                        <h2>Upcoming Bills</h2>
+                                    </div>
+                                </div>
+                                <div class="bill-row">
+                                    <div class="bill-icon">🏠</div>
+                                    <div class="bill-info">
+                                        <strong>Monthly Rent</strong>
+                                        <span>Due Oct 22</span>
+                                    </div>
+                                    <div class="bill-amt">RS 1,200.00</div>
+                                </div>
+                                <div class="bill-row">
+                                    <div class="bill-icon">📶</div>
+                                    <div class="bill-info">
+                                        <strong>Fiber Internet</strong>
+                                        <span>Due Oct 18</span>
+                                    </div>
+                                    <div class="bill-amt">RS 60.00</div>
+                                </div>
+                                <div class="bill-row">
+                                    <div class="bill-icon">⚡</div>
+                                    <div class="bill-info">
+                                        <strong>Electricity</strong>
+                                        <span>Due Oct 22</span>
+                                    </div>
+                                    <div class="bill-amt">RS 85.20</div>
+                                </div>
+                            </div>
+
+                            <!-- CTA -->
+                            <div class="cta-card">
+                                <h3>Stay Tracked</h3>
+                                <p>Add your latest spendings and keep records clean.</p>
+                                <a href="#calendar" class="btn btn-blue">+ New Entry</a>
+                            </div>
+
+                        </div><!-- /right-col -->
+
+                    </div><!-- /dash-body -->
+                </div><!-- /main -->
+            </div><!-- /app-layout -->
+        </div><!-- /dashboard -->
+
+
+        <!-- ══════════════════════════════════════
+     PAGE 3 — CALENDAR
+     URL: index.html#calendar
+══════════════════════════════════════ -->
+        <div id="calendar" class="section">
+            <div class="app-layout">
+
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div class="brand">
+                        <div class="brand-icon">◇</div>
+                        <span class="brand-name">Expenses Tracker</span>
+                    </div>
+                    <ul class="nav">
+                        <li><a href="#dashboard"><span class="nav-icon">⊞</span> Dashboard</a></li>
+                        <li><a href="#calendar" class="active"><span class="nav-icon">📅</span> Calendar</a></li>
+                        <li><a href="#dashboard"><span class="nav-icon">⇄</span> Transactions</a></li>
+                        <li><a href="#dashboard"><span class="nav-icon">👤</span> Profile</a></li>
+                        <li><a href="#dashboard"><span class="nav-icon">⚙</span> Settings</a></li>
+                    </ul>
+                    <a href="#login" class="logout">↩ Logout</a>
+                </aside>
+
+                <!-- Main Content -->
+                <div class="main">
+
+                    <!-- Topbar -->
+                    <header class="topbar">
+                        <span class="topbar-title">Calendar</span>
+                        <div class="search">
+                            <span class="search-icon">🔍</span>
+                            <input type="text" placeholder="Search transactions..." />
+                        </div>
+                        <div class="user-chip">
+                            <div>
+                                <strong>Ram</strong>
+                                <span>Premium Plan</span>
+                            </div>
+                            <div class="avatar">R</div>
+                        </div>
+                    </header>
+
+                    <!-- Calendar Body -->
+                    <div class="cal-body">
+
+                        <!-- Calendar Header -->
+                        <div class="cal-header">
+                            <h2>📅 October 2024</h2>
+                            <div class="cal-nav">
+                                <a href="#calendar">← Prev</a>
+                                <a href="#calendar">Today</a>
+                                <a href="#calendar">Next →</a>
+                            </div>
+                        </div>
+
+                        <!-- Legend -->
+                        <div class="cal-legend">
+                            <div class="legend-item">
+                                <div class="legend-dot" style="background:#0d2b1a; border:1px solid #2ecc71"></div>
+                                <span>Income (Green)</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-dot" style="background:#2b1010; border:1px solid #e74c3c"></div>
+                                <span>Expense (Red)</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-dot"
+                                    style="background:#4a7fa5; border-radius:50%; width:10px;height:10px"></div>
+                                <span>Today</span>
+                            </div>
+                        </div>
+
+                        <!-- Calendar Grid -->
+                        <div class="cal-grid">
+
+                            <!-- Weekday Headers -->
+                            <div class="cal-weekdays">
+                                <span>Sun</span>
+                                <span>Mon</span>
+                                <span>Tue</span>
+                                <span>Wed</span>
+                                <span>Thu</span>
+                                <span>Fri</span>
+                                <span>Sat</span>
+                            </div>
+
+                            <!-- Days Grid — October 2024 starts on Tuesday -->
+                            <div class="cal-days">
+
+                                <!-- Empty slots before Oct 1 (Sun, Mon) -->
+                                <div class="cal-day day-empty"><span class="day-num">-</span></div>
+                                <div class="cal-day day-empty"><span class="day-num">-</span></div>
+
+                                <!-- Oct 1 -->
+                                <div class="cal-day">
+                                    <span class="day-num">1</span>
+                                    <div class="entry entry-income">+RS 4,200 Salary</div>
+                                </div>
+
+                                <!-- Oct 2 -->
+                                <div class="cal-day">
+                                    <span class="day-num">2</span>
+                                    <div class="entry entry-expense">-RS 1,200 Housing</div>
+                                </div>
+
+                                <!-- Oct 3 -->
+                                <div class="cal-day">
+                                    <span class="day-num">3</span>
+                                    <div class="entry entry-expense">-RS 85.50 Dining</div>
+                                </div>
+
+                                <!-- Oct 4 -->
+                                <div class="cal-day">
+                                    <span class="day-num">4</span>
+                                    <div class="entry entry-expense">-RS 45 Transport</div>
+                                </div>
+
+                                <!-- Oct 5 -->
+                                <div class="cal-day">
+                                    <span class="day-num">5</span>
+                                    <div class="entry entry-expense">-RS 60 Internet</div>
+                                </div>
+
+                                <!-- Oct 6 -->
+                                <div class="cal-day"><span class="day-num">6</span></div>
+
+                                <!-- Oct 7 -->
+                                <div class="cal-day"><span class="day-num">7</span></div>
+
+                                <!-- Oct 8 -->
+                                <div class="cal-day">
+                                    <span class="day-num">8</span>
+                                    <div class="entry entry-expense">-RS 30 Groceries</div>
+                                </div>
+
+                                <!-- Oct 9 -->
+                                <div class="cal-day"><span class="day-num">9</span></div>
+
+                                <!-- Oct 10 -->
+                                <div class="cal-day"><span class="day-num">10</span></div>
+
+                                <!-- Oct 11 -->
+                                <div class="cal-day"><span class="day-num">11</span></div>
+
+                                <!-- Oct 12 -->
+                                <div class="cal-day"><span class="day-num">12</span></div>
+
+                                <!-- Oct 13 -->
+                                <div class="cal-day">
+                                    <span class="day-num">13</span>
+                                    <div class="entry entry-income">+RS 500 Freelance</div>
+                                </div>
+
+                                <!-- Oct 14 -->
+                                <div class="cal-day"><span class="day-num">14</span></div>
+
+                                <!-- Oct 15 -->
+                                <div class="cal-day">
+                                    <span class="day-num">15</span>
+                                    <div class="entry entry-expense">-RS 120 Shopping</div>
+                                </div>
+
+                                <!-- Oct 16 -->
+                                <div class="cal-day"><span class="day-num">16</span></div>
+
+                                <!-- Oct 17 -->
+                                <div class="cal-day"><span class="day-num">17</span></div>
+
+                                <!-- Oct 18 -->
+                                <div class="cal-day">
+                                    <span class="day-num">18</span>
+                                    <div class="entry entry-expense">-RS 60 Internet</div>
+                                </div>
+
+                                <!-- Oct 19 -->
+                                <div class="cal-day"><span class="day-num">19</span></div>
+
+                                <!-- Oct 20 -->
+                                <div class="cal-day"><span class="day-num">20</span></div>
+
+                                <!-- Oct 21 -->
+                                <div class="cal-day"><span class="day-num">21</span></div>
+
+                                <!-- Oct 22 — Today highlight -->
+                                <div class="cal-day day-today">
+                                    <span class="day-num">22</span>
+                                    <div class="entry entry-expense">-RS 1,200 Rent</div>
+                                    <div class="entry entry-expense">-RS 85 Electric</div>
+                                </div>
+
+                                <!-- Oct 23 -->
+                                <div class="cal-day"><span class="day-num">23</span></div>
+
+                                <!-- Oct 24 -->
+                                <div class="cal-day"><span class="day-num">24</span></div>
+
+                                <!-- Oct 25 -->
+                                <div class="cal-day"><span class="day-num">25</span></div>
+
+                                <!-- Oct 26 -->
+                                <div class="cal-day"><span class="day-num">26</span></div>
+
+                                <!-- Oct 27 -->
+                                <div class="cal-day"><span class="day-num">27</span></div>
+
+                                <!-- Oct 28 -->
+                                <div class="cal-day"><span class="day-num">28</span></div>
+
+                                <!-- Oct 29 -->
+                                <div class="cal-day"><span class="day-num">29</span></div>
+
+                                <!-- Oct 30 -->
+                                <div class="cal-day"><span class="day-num">30</span></div>
+
+                                <!-- Oct 31 -->
+                                <div class="cal-day">
+                                    <span class="day-num">31</span>
+                                </div>
+
+                                <!-- Fill remaining cells to complete the 5th row (Nov 1, 2) -->
+                                <div class="cal-day day-empty"><span class="day-num">-</span></div>
+                                <div class="cal-day day-empty"><span class="day-num">-</span></div>
+
+                            </div><!-- /cal-days -->
+                        </div><!-- /cal-grid -->
+
+                        <!-- Add Entry Form (static prototype) -->
+                        <div class="add-entry-section">
+                            <h3>+ Add New Entry</h3>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label>Date</label>
+                                    <input type="date" value="2024-10-22" />
+                                </div>
+                                <div class="form-group">
+                                    <label>Type</label>
+                                    <select>
+                                        <option>Expense</option>
+                                        <option>Income</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Category</label>
+                                    <select>
+                                        <option>Select...</option>
+                                        <option>Housing</option>
+                                        <option>Dining</option>
+                                        <option>Transport</option>
+                                        <option>Internet</option>
+                                        <option>Salary</option>
+                                        <option>Freelance</option>
+                                        <option>Groceries</option>
+                                        <option>Shopping</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Amount (RS)</label>
+                                    <input type="number" placeholder="RS 0.00" />
+                                </div>
+                            </div>
+                            <div class="form-group" style="margin-top:14px; max-width:600px;">
+                                <label>Notes (Optional)</label>
+                                <textarea placeholder="Add details..."></textarea>
+                            </div>
+                            <div style="margin-top:16px; display:flex; gap:12px;">
+                                <a href="#calendar" class="btn btn-blue" style="width:160px;">Add Entry</a>
+                                <a href="#calendar" class="btn btn-outline" style="width:120px;">Cancel</a>
+                            </div>
+                        </div>
+
+                    </div><!-- /cal-body -->
+                </div><!-- /main -->
+            </div><!-- /app-layout -->
+        </div><!-- /calendar -->
+
+</body>
+
+</html>
